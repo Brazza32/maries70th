@@ -1,0 +1,14 @@
+import qrcode
+
+# URL to your hosted page
+url = "https://brazza32.github.io/maries70th"
+
+# Generate QR code
+qr = qrcode.QRCode(version=1, box_size=10, border=4)
+qr.add_data(url)
+qr.make(fit=True)
+img = qr.make_image(fill_color="black", back_color="white")
+
+# Save QR code as PNG
+img.save("maries70th_qrcode.png")
+print("QR code saved as maries70th_qrcode.png")
